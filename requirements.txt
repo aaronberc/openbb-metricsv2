@@ -67,7 +67,7 @@ pydantic_core==2.18.1
 Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1700607939962/work
 pyproject_hooks==1.0.0
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-youtube==0.9.4
 pytrends==4.9.2
 pytz==2024.1
