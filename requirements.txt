@@ -17,7 +17,7 @@ dataclasses-json==0.6.4
 debugpy @ file:///Users/runner/miniforge3/conda-bld/debugpy_1707444470971/work
 decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1641555617451/work
 distlib==0.3.8
-dulwich==0.21.7
+dulwich==1.2.9
 exceptiongroup @ file:///home/conda/feedstock_root/build_artifacts/exceptiongroup_1704921103267/work
 executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1698579936712/work
 fastjsonschema==2.19.1
