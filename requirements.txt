@@ -52,7 +52,7 @@ pexpect @ file:///home/conda/feedstock_root/build_artifacts/pexpect_170611312530
 pickleshare @ file:///home/conda/feedstock_root/build_artifacts/pickleshare_1602536217715/work
 pkginfo==1.10.0
 platformdirs==4.2.0
-poetry==1.8.2
+poetry==2.3.4
 poetry-core==1.9.0
 poetry-plugin-export==1.7.1
 praw==7.7.1
