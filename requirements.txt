@@ -35,7 +35,7 @@ jedi @ file:///home/conda/feedstock_root/build_artifacts/jedi_1696326070614/work
 jupyter_client @ file:///home/conda/feedstock_root/build_artifacts/jupyter_client_1710255804825/work
 jupyter_core @ file:///Users/runner/miniforge3/conda-bld/jupyter_core_1710257537977/work
 keyring==24.3.1
-lxml==5.2.1
+lxml==6.1.0
 marshmallow==3.21.1
 matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1713250518406/work
 more-itertools==10.2.0
